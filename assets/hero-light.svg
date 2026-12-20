@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Remocode Studio — Focused tools for AI workflows">
+  <defs>
+    <linearGradient id="bg-light" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FBF9F4"/>
+      <stop offset="100%" stop-color="#F2EFE7"/>
+    </linearGradient>
+    <linearGradient id="coral-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EB6B54"/>
+      <stop offset="100%" stop-color="#D95740"/>
+    </linearGradient>
+    <pattern id="grid-light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#D5D0C5" opacity="0.75"/>
+    </pattern>
+  </defs>
+
+  <!-- Outer Canvas -->
+  <rect x="1" y="1" width="1198" height="298" rx="20" fill="url(#bg-light)" stroke="#DDD9CF" stroke-width="1.5"/>
+
+  <!-- Subtle Right Dot Field -->
+  <rect x="674" y="16" width="510" height="268" rx="14" fill="url(#grid-light)"/>
+
+  <!-- Subtle Warm Glow -->
+  <circle cx="1140" cy="40" r="140" fill="#E45F48" opacity="0.06"/>
+
+  <!-- Left Content: Eyebrow Pill -->
+  <rect x="56" y="44" width="290" height="28" rx="14" fill="#FBEAE6" stroke="#F0CFC7" stroke-width="1"/>
+  <circle cx="74" cy="58" r="3.5" fill="#E45F48"/>
+  <text x="88" y="62.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#BE4533">REMOCODE STUDIO · BLUEORIGIN</text>
+
+  <!-- Brand Mark + Wordmark -->
+  <g transform="translate(56, 94)">
+    <rect x="0" y="0" width="54" height="54" rx="13" fill="url(#coral-grad)"/>
+    <path d="M15 19 L25 27 L15 35" fill="none" stroke="#FFFDFA" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="28" y1="35" x2="40" y2="35" stroke="#FFFDFA" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <text x="126" y="136" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, sans-serif" font-size="44" font-weight="750" letter-spacing="-1.2" fill="#1D1D1A">Remocode</text>
+
+  <!-- Taglines -->
+  <text x="56" y="192" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="600" fill="#1D1D1A">为 AI 工作流打造独立而专注的工具</text>
+  <text x="56" y="224" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Inter, sans-serif" font-size="14.5" font-weight="400" fill="#68665F">Focused tools for everyday AI workflows — IDE, Proxy, Browser &amp; macOS Craft.</text>
+
+  <!-- Bottom Meta -->
+  <text x="56" y="262" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500" fill="#716E66">remocode.cc   ·   6 Products   ·   One Unified Account</text>
+
+  <!-- Right Ecosystem Stack Card -->
+  <g transform="translate(714, 38)">
+    <rect x="0" y="0" width="430" height="224" rx="14" fill="#FFFDFA" stroke="#DDD9CF" stroke-width="1.2"/>
+    <!-- Card Header -->
+    <circle cx="20" cy="20" r="4" fill="#E45F48" opacity="0.85"/>
+    <circle cx="34" cy="20" r="4" fill="#DDD9CF"/>
+    <circle cx="48" cy="20" r="4" fill="#DDD9CF"/>
+    <text x="410" y="24" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1" fill="#716E66">WORKFLOW STACK</text>
+    <line x1="0" y1="38" x2="430" y2="38" stroke="#ECE8DF" stroke-width="1"/>
+
+    <!-- Row 1: Remocode -->
+    <rect x="14" y="50" width="402" height="36" rx="8" fill="#F7F5EF"/>
+    <circle cx="32" cy="68" r="4.5" fill="#E45F48"/>
+    <text x="46" y="72.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', sans-serif" font-size="13.5" font-weight="650" fill="#1D1D1A">Remocode</text>
+    <text x="400" y="72" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#68665F">Native Agent IDE · Remote</text>
+
+    <!-- Row 2: reRoute -->
+    <rect x="14" y="92" width="402" height="36" rx="8" fill="#F7F5EF"/>
+    <circle cx="32" cy="110" r="4.5" fill="#286BD6"/>
+    <text x="46" y="114.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', sans-serif" font-size="13.5" font-weight="650" fill="#1D1D1A">reRoute</text>
+    <text x="400" y="114" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#68665F">Local AI Proxy · Routing</text>
+
+    <!-- Row 3: reBrowser -->
+    <rect x="14" y="134" width="402" height="36" rx="8" fill="#F7F5EF"/>
+    <circle cx="32" cy="152" r="4.5" fill="#6A675F"/>
+    <text x="46" y="156.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', sans-serif" font-size="13.5" font-weight="650" fill="#1D1D1A">reBrowser</text>
+    <text x="400" y="156" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#68665F">MCP Browser · Live Replay</text>
+
+    <!-- Row 4: reBar · Repose · Remowork -->
+    <rect x="14" y="176" width="402" height="36" rx="8" fill="#F7F5EF"/>
+    <circle cx="32" cy="194" r="4.5" fill="#176D76"/>
+    <text x="46" y="198.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', sans-serif" font-size="13.5" font-weight="650" fill="#1D1D1A">reBar · Repose · Remowork</text>
+    <text x="400" y="198" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#68665F">macOS · Web</text>
+  </g>
+</svg>
